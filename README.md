@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-# IndusMind-AI
-=======
+
 # IndusMind AI
 
 Enterprise Industrial Intelligence Platform powered by AI.
